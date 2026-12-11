@@ -13,6 +13,8 @@ import Projects from "./components/Projects";
 import Certifications from "./components/Certifications";
 import Footer from "./components/Footer";
 import WhatsAppFloat from "./components/WhatsAppFloat";
+import ScrollStats from "./components/ScrollStats";
+import PixelCompanion from "./components/PixelCompanion";
 
 const TrakkonCaseStudy = lazy(() =>
   import("./components/TrakkonCaseStudy.jsx")
@@ -134,6 +136,7 @@ const PortfolioHome = () => {
       <Navbar />
       <HeroSection />
       <main className="landing-scroll-content">
+        <ScrollStats />
         <div id="techStack">
           <TechStack />
         </div>
@@ -151,6 +154,7 @@ const PortfolioHome = () => {
         </div>
       </main>
       <WhatsAppFloat />
+      <PixelCompanion />
     </div>
   );
 };

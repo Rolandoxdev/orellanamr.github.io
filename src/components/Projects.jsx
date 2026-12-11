@@ -163,11 +163,11 @@ const Projects = () => {
         <Grid item xs={12} md={6}>
           <Typography
             variant="h2"
-            fontWeight="bold"
             color="#000000"
             sx={{
               textAlign: "left",
               fontSize: { xs: "2.5rem", md: "4rem", lg: "5rem" },
+              typography: "pixelFont",
             }}
             gutterBottom
           >
@@ -179,6 +179,7 @@ const Projects = () => {
             variant="h3"
             color="#000000"
             sx={{
+              fontFamily: (theme) => theme.typography.pixelFont.fontFamily,
               textAlign: "left",
               fontSize: { xs: "1.1rem", md: "1.5rem", lg: "1.5rem" },
             }}

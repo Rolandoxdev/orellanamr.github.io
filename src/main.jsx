@@ -9,6 +9,7 @@ import theme from "./theme.js";
 import "./scroll-reveal.css";
 import "./hero-visual.css";
 import "./landing-scroll.css";
+import "./scroll-companions.css";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>

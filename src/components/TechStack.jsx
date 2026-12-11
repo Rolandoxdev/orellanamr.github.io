@@ -41,7 +41,7 @@ const TechStack = () => (
       textAlign={"center"}
       variant="h4"
       fontSize={25}
-      fontWeight="bold"
+      sx={{ typography: "pixelFont", textTransform: "uppercase" }}
       gutterBottom
     >
       Tech Stack

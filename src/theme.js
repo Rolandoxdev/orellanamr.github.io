@@ -1,6 +1,7 @@
 import { createTheme } from "@mui/material/styles";
 import { grey, teal } from "@mui/material/colors";
 import "@fontsource/poppins";
+import "@fontsource/geist-pixel";
 
 const theme = createTheme({
   palette: {
@@ -21,6 +22,14 @@ const theme = createTheme({
   },
   typography: {
     fontFamily: "Poppins, Arial, sans-serif",
+    // Secondary display face: pixel/mono identity for short labels,
+    // section headings and numeric counters only. Long-form copy stays Poppins.
+    // Geist Pixel is grid-designed: no extra letter-spacing so glyphs keep
+    // their pixel rhythm (the hero label sets its own spacing explicitly).
+    pixelFont: {
+      fontFamily: "'Geist Pixel', 'Poppins', monospace",
+      fontWeight: 400,
+    },
     h1: {
       fontSize: "66pt",
       fontWeight: "Black",

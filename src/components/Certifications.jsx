@@ -139,10 +139,11 @@ const Certifications = () => {
     >
       <Typography
         variant="h4"
-        fontWeight="bold"
         sx={{
           mt: { xs: 6, sm: 0, md: 2, lg: 2 },
           mb: 6,
+          typography: "pixelFont",
+          textTransform: "uppercase",
         }}
       >
         {t("certifications")}

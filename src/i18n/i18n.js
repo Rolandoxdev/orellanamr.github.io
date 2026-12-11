@@ -19,6 +19,14 @@ const resources = {
         scrollDown: "Scroll Down",
       },
 
+      // Metrics band (scroll-triggered counters)
+      stats: {
+        band_label: "Career highlights",
+        dev_years: "Years in Development",
+        design_years: "Years in Design & Marketing",
+        real_projects: "Records & users in real projects",
+      },
+
       // General
       about: "About",
       about_me_description:
@@ -173,6 +181,15 @@ const resources = {
           "Desarrollador React Native con 3 años de experiencia construyendo y lanzando aplicaciones móviles en producción. Construyendo arquitecturas escalables, sistemas multi-tenant y despliegues en App Store usando React Native, Redux Toolkit y APIs REST.",
         scrollDown: "Deslizar hacia abajo",
       },
+
+      // Banda de métricas (contadores animados con el scroll)
+      stats: {
+        band_label: "Logros profesionales",
+        dev_years: "Años en Desarrollo",
+        design_years: "Años en Diseño y Marketing",
+        real_projects: "Registros y usuarios en proyectos reales",
+      },
+
       // General
       about: "Acerca",
       about_me_description:

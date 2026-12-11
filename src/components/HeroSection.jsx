@@ -101,6 +101,7 @@ const HeroSection = () => {
             variant="h1"
             color="white"
             sx={{
+              fontFamily: (theme) => theme.typography.pixelFont.fontFamily,
               fontWeight: "bold",
               mr: 2,
               fontSize: { xs: "2.5rem", md: "4rem", lg: "5rem" },
@@ -116,6 +117,7 @@ const HeroSection = () => {
             variant="h1"
             color="#6E6E6E"
             sx={{
+              fontFamily: (theme) => theme.typography.pixelFont.fontFamily,
               fontWeight: "bold",
               fontSize: { xs: "2rem", md: "4rem", lg: "5rem" },
               letterSpacing: "1rem",
@@ -128,6 +130,7 @@ const HeroSection = () => {
             variant="h1"
             color="#00DA94"
             sx={{
+              fontFamily: (theme) => theme.typography.pixelFont.fontFamily,
               fontWeight: "bold",
               fontSize: { xs: "2.5rem", md: "4rem", lg: "5rem" },
             }}
